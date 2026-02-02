@@ -1,0 +1,12 @@
+# Lawler's Law Validator - Python Dependencies
+
+# Core data analysis
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Visualization (optional but recommended)
+matplotlib>=3.5.0
+
+# Web scraping (optional - only needed for Basketball-Reference source)
+requests>=2.28.0
+beautifulsoup4>=4.11.0

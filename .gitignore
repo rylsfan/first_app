@@ -9,3 +9,17 @@ doc/app
 *.swp
 *~
 .DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.env
+venv/
+ENV/
+
+# Lawler's Law Validator outputs
+plots/
+*.csv
